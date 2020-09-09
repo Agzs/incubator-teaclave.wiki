@@ -21,11 +21,12 @@
 
 ## 其他Tips
 
-[内网服务器访问外网](https://github.com/Agzs/incubator-teaclave/wiki/%E5%86%85%E7%BD%91%E6%9C%8D%E5%8A%A1%E5%99%A8%E8%AE%BF%E9%97%AE%E5%A4%96%E7%BD%91)
+[内网服务器访问外网](https://github.com/Agzs/incubator-teaclave/wiki/内网服务器访问外网)
 
 [docker vs docker-compose](https://github.com/Agzs/incubator-teaclave/wiki/docker-vs-docker-compose)
 
 [更新fork的仓库](https://github.com/Agzs/incubator-teaclave/wiki/更新fork的仓库)
 
+[SGX环境变量](https://github.com/Agzs/incubator-teaclave/wiki/SGX环境变量)
 
 
