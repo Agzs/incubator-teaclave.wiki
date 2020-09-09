@@ -25,5 +25,7 @@
 
 [docker vs docker-compose](https://github.com/Agzs/incubator-teaclave/wiki/docker-vs-docker-compose)
 
+[更新fork的仓库](https://github.com/Agzs/incubator-teaclave/wiki/更新fork的仓库)
+
 
 
