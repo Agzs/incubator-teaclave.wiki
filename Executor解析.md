@@ -29,7 +29,7 @@
 
 上述函数的相关文件所在目录如下:
 - 函数定义所在路径为`incubator-teaclave/function/src`
-- 函数示例所在路径为`/home/ethtest/incubator-teaclave/examples/python/`
+- 函数示例所在路径为`incubator-teaclave/examples/python/`
 - 函数测试所在路径为`incubator-teaclave/tests/functional/enclave/src/end_to_end/`
 
 ### MesaPy Executor
@@ -41,7 +41,7 @@
 目前，`Teaclave`支持使用python实现自定义函数，函数名分别为`mesapy_XXX.py`和`mesapy_XXX_payload.py`，具体操作见[Write Functions in Python](https://github.com/Agzs/incubator-teaclave/blob/master/docs/functions-in-python.md)
 
 上述函数的相关文件所在目录如下:
-- 函数定义和示例所在路径为`/home/ethtest/incubator-teaclave/examples/python/`
+- 函数定义和示例所在路径为`incubator-teaclave/examples/python/`
 - 函数测试所在路径为`incubator-teaclave/tests/functional/enclave/src/end_to_end/`
 
 ### 新增Executor
