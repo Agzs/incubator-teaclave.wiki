@@ -3,7 +3,7 @@
 
 主要的做法是在`incubator-teaclave/examples/python/`目录下新建函数名分别为`mesapy_XXX.py`和`mesapy_XXX_payload.py`的文件
 
-- `mesapy_XXX_payload.py`定义函数的具体功能，即`entrypoint`，比如`echo`函数中的`返回输入参数`的功能
+- `mesapy_XXX_payload.py`定义函数的具体功能，函数入口为`entrypoint`，比如`echo`函数中的`返回输入参数`的功能
 
 - `mesapy_XXX.py`定义相关类和客户端函数的注册、以及task的创建、调用、获取结果等操作
 
@@ -11,7 +11,6 @@
 ```
 SGX_MODE=SW PYTHONPATH=../../sdk/python python3 mesapy_printf.py mesapy_printf_payload.py 'Hello, Teaclave.MesaPy.Printf!'
 ```
-
 
 ### Modules
 
