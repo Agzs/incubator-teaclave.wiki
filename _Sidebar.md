@@ -7,9 +7,13 @@
 
 [示例代码运行](https://github.com/Agzs/incubator-teaclave/wiki/%E7%A4%BA%E4%BE%8B%E4%BB%A3%E7%A0%81%E8%BF%90%E8%A1%8C)
 
+[新增Builtin函数](https://github.com/Agzs/incubator-teaclave/wiki/新增Builtin函数)
+
+[新增MesaPy函数](https://github.com/Agzs/incubator-teaclave/wiki/新增MesaPy函数)
+
 ## 核心组件
 
-[]()
+[Executor解析](https://github.com/Agzs/incubator-teaclave/wiki/Executor解析)
 
 ## sdk的开发使用
 
@@ -17,9 +21,7 @@
 
 ## 源码解读
 
-[Builtin Executor](https://github.com/Agzs/incubator-teaclave/wiki/Builtin-Executor)
-
-[MesaPy Executor](https://github.com/Agzs/incubator-teaclave/wiki/MesaPy-Executor)
+[]()
 
 ## 其他Tips
 
