@@ -1,8 +1,8 @@
-官方文档[How to Add Built-in Functions](https://github.com/Agzs/incubator-teaclave/blob/master/docs/builtin-functions.md), 该文档以`private join and
+官方文档 [How to Add Built-in Functions](https://github.com/Agzs/incubator-teaclave/blob/master/docs/builtin-functions.md), 该文档以`private join and
 compute`为例（查找多方输入数据的交集，计算公共项之和），介绍如何Rust语言编写相关函数，实现内建函数。
 
 
-仿照`echo`实现`printf`函数，函数入口为[`run`函数](https://github.com/Agzs/incubator-teaclave/blob/master/function/src/printf.rs)，具体修改见[commit-83792955](https://github.com/Agzs/incubator-teaclave/commit/83792955d2c4c43442cd3441fd13e81b4462f7af)
+下面，主要讲个比较简单的函数，即仿照`echo`实现`printf`函数，函数入口为[`run`函数](https://github.com/Agzs/incubator-teaclave/blob/master/function/src/printf.rs)，具体修改见[commit-83792955](https://github.com/Agzs/incubator-teaclave/commit/83792955d2c4c43442cd3441fd13e81b4462f7af)
 
 1. `examples/python/builtin_printf.py`
 ```python
