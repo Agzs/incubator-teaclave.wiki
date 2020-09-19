@@ -15,6 +15,15 @@
 
 [Executor解析](https://github.com/Agzs/incubator-teaclave/wiki/Executor解析)
 
+[访问控制解析](https://github.com/Agzs/incubator-teaclave/wiki/访问控制解析)
+
+[交互认证解析](https://github.com/Agzs/incubator-teaclave/wiki/交互认证解析)
+
+[威胁模型解析](https://github.com/Agzs/incubator-teaclave/wiki/威胁模型解析)
+
+[内置服务解析](https://github.com/Agzs/incubator-teaclave/wiki/内置服务解析)
+
+
 ## sdk的开发使用
 
 []()
