@@ -38,6 +38,8 @@
 
 [docker vs docker-compose](https://github.com/Agzs/incubator-teaclave/wiki/docker-vs-docker-compose)
 
+[containers vs VMs](https://github.com/Agzs/incubator-teaclave/wiki/containers -vs-VMs)
+
 [更新fork的仓库](https://github.com/Agzs/incubator-teaclave/wiki/更新fork的仓库)
 
 [SGX环境变量](https://github.com/Agzs/incubator-teaclave/wiki/SGX环境变量)
